@@ -1,0 +1,107 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+  background: #000;
+  color: #fff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+header nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s;
+}
+header nav ul li a:hover {
+  color: #1db954; /* Spotify green */
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #1db954, #191414);
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+.hero p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+.hero .btn {
+  background: #fff;
+  color: #1db954;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+.hero .btn:hover {
+  background: #1db954;
+  color: #fff;
+}
+
+/* Main Content */
+main {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  gap: 20px;
+  padding: 40px;
+  background: #f4f4f4;
+}
+.content-block {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+.sidebar {
+  background: #eaeaea;
+  padding: 20px;
+  border-radius: 10px;
+}
+.sidebar ul {
+  margin-top: 10px;
+  list-style: square;
+  padding-left: 20px;
+}
+
+/* Footer */
+footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+footer .footer-links {
+  margin-top: 10px;
+}
+footer .footer-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s;
+}
+footer .footer-links a:hover {
+  color: #1db954;
+}
